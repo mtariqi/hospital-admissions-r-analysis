@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : hospital-admissions-r-analysis
+# File        : scripts/hospital_admissions_analysis_cleaned.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 #-------------------------------------------------------------------------------
 # HOSPITAL ADMISSIONS DATA ANALYSIS (R) — CLEANED / RUNNABLE VERSION
 # Author      : Md Tariqul Islam (Tariq)
